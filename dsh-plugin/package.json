@@ -1,0 +1,29 @@
+{
+  "name": "@pbon/dsh-pc-status",
+  "version": "0.3.0",
+  "description": "Minimal DeepSeek Harness status bridge: pushes agent state to PhoneBox, never approves anything.",
+  "main": "index.js",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "cordis": "*"
+  },
+  "peerDependenciesMeta": {
+    "cordis": {
+      "optional": true
+    }
+  }
+}

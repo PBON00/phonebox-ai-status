@@ -1,0 +1,49 @@
+{
+  "api": 1,
+  "id": "pbon-ai-status",
+  "name": "AI Status CN",
+  "description": "OpenCode Go quota, airport traffic rings and expandable DSH status for a desk panel.",
+  "version": "0.6.0",
+  "author": "pbon",
+  "license": "MIT",
+  "icon": "icon.svg",
+  "minPhoneBox": "0.11.5",
+  "reads": {
+    "push": [
+      "pbon-ai-status.*"
+    ]
+  },
+  "locales": [
+    "en",
+    "zh"
+  ],
+  "widgets": [
+    {
+      "id": "panel",
+      "name": "AI Status",
+      "desc": "Quota + airport rings left, DSH status with expandable event stream right.",
+      "html": "panel.html",
+      "css": [
+        "panel.css"
+      ],
+      "js": [
+        "panel.js"
+      ],
+      "w": 6,
+      "h": 4,
+      "minW": 3,
+      "minH": 1,
+      "options": [
+        {
+          "key": "warnPercent",
+          "label": "Warn percent",
+          "type": "number",
+          "default": 80,
+          "min": 1,
+          "max": 100,
+          "step": 1
+        }
+      ]
+    }
+  ]
+}

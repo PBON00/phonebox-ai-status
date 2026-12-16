@@ -1,0 +1,92 @@
+<div class="pbon-root" id="root">
+  <div class="view-full">
+    <div class="col-left">
+      <section class="quota-pane" aria-label="quota">
+        <div class="quota-top">
+          <span class="quota-title" id="quota-title">额度</span>
+          <span class="quota-muse" id="quota-muse" hidden></span>
+          <span class="stale-flag" id="quota-stale" hidden>数据过期</span>
+        </div>
+        <div class="quota-body" id="quota-body">
+          <div class="quota-cols" id="quota-cols">
+            <div class="qcol" data-k="rolling">
+              <div class="qcol-head">
+                <span class="qlabel" data-k-label="rolling">5h</span>
+                <span class="qnum" id="num-rolling">--</span>
+              </div>
+              <span class="qbar"><span class="qbar-fill" id="fill-rolling"></span></span>
+              <span class="qreset" id="reset-rolling"></span>
+            </div>
+            <div class="qcol" data-k="weekly">
+              <div class="qcol-head">
+                <span class="qlabel" data-k-label="weekly">周</span>
+                <span class="qnum" id="num-weekly">--</span>
+              </div>
+              <span class="qbar"><span class="qbar-fill" id="fill-weekly"></span></span>
+              <span class="qreset" id="reset-weekly"></span>
+            </div>
+            <div class="qcol" data-k="monthly">
+              <div class="qcol-head">
+                <span class="qlabel" data-k-label="monthly">月</span>
+                <span class="qnum" id="num-monthly">--</span>
+              </div>
+              <span class="qbar"><span class="qbar-fill" id="fill-monthly"></span></span>
+              <span class="qreset" id="reset-monthly"></span>
+            </div>
+          </div>
+          <div class="quota-msg" id="quota-msg" hidden></div>
+          <div class="quota-sub" id="quota-sub" hidden></div>
+        </div>
+      </section>
+
+      <section class="air-pane" aria-label="airports">
+        <div class="air-cell" id="air-toconect">
+          <div class="ring-wrap">
+            <svg class="ring" viewBox="0 0 100 100" aria-hidden="true">
+              <circle class="ring-track" cx="50" cy="50" r="42"></circle>
+              <circle class="ring-value" id="ring-toconect" cx="50" cy="50" r="42"></circle>
+            </svg>
+            <div class="ring-center" id="center-toconect">--</div>
+          </div>
+          <div class="air-name" id="air-name-toconect">ToConect</div>
+          <div class="air-used" id="air-used-toconect"></div>
+          <div class="air-exp" id="air-exp-toconect"></div>
+        </div>
+        <div class="air-cell" id="air-ikuuu">
+          <div class="ring-wrap">
+            <svg class="ring" viewBox="0 0 100 100" aria-hidden="true">
+              <circle class="ring-track" cx="50" cy="50" r="42"></circle>
+              <circle class="ring-value" id="ring-ikuuu" cx="50" cy="50" r="42"></circle>
+            </svg>
+            <div class="ring-center" id="center-ikuuu">--</div>
+          </div>
+          <div class="air-name" id="air-name-ikuuu">iKuuu</div>
+          <div class="air-used" id="air-used-ikuuu"></div>
+          <div class="air-exp" id="air-exp-ikuuu"></div>
+        </div>
+      </section>
+    </div>
+
+    <section class="dsh-pane" aria-label="dsh">
+      <div class="dsh-card" id="row-pc">
+        <div class="dsh-card-head">
+          <span class="dot" id="dot-pc"></span>
+          <span class="dsh-name" id="name-pc">主电脑</span>
+          <span class="dsh-hint" id="expand-hint-pc">流水 ▾</span>
+        </div>
+        <div class="dsh-state" id="state-pc">--</div>
+        <div class="dsh-detail" id="detail-pc">未接入</div>
+        <div class="dsh-events" id="events-pc" hidden></div>
+        <div class="dsh-foot">
+          <span class="dsh-elapsed" id="elapsed-pc"></span>
+          <span class="dsh-step" id="step-pc"></span>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="view-line" hidden>
+    <span class="line-quota" id="line-quota">--</span>
+    <span class="line-dsh" id="line-dsh">DSH 空闲</span>
+  </div>
+</div>

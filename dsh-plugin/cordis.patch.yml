@@ -1,0 +1,11 @@
+- insert:
+    - id: dsh-pc-status
+      name: '@pbon/dsh-pc-status'
+      config:
+        phoneboxUrl: 'http://127.0.0.1:8765'
+        pushKey: 'pbon-ai-status.dsh-pc'
+        pushTtl: 180
+        heartbeatMs: 30000
+        chunkThrottleMs: 500
+        doneToIdleMs: 60000
+        logEvents: false

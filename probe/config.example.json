@@ -1,0 +1,17 @@
+{
+  "db_path": "/path/to/new-api/data/one-api.db",
+  "channel_id": null,
+  "channel_match": "opencode",
+  "token_name_like": "MUSE%",
+  "quota_per_usd": 500000,
+  "usage_url": "https://opencode.ai/zen/go/v1/usage",
+  "proxy_url": null,
+  "phonebox_url": "https://<phonebox-host>:8766",
+  "webhook_key": "",
+  "interval_s": 60,
+  "timeout_s": 15,
+  "airports_enabled": true,
+  "airports_interval_s": 600,
+  "airports_openclash_container": "openwrt-clone",
+  "airports_subscriptions": []
+}
